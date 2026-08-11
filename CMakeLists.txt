@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16...3.27)
-project(px4-rerun VERSION 0.1.0 LANGUAGES CXX) # x-release-please-version
+project(px4-rerun VERSION 1.0.0 LANGUAGES CXX) # x-release-please-version
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -8,7 +8,7 @@ include(FetchContent)
 
 # Rerun SDK
 FetchContent_Declare(rerun_sdk
-    URL https://github.com/rerun-io/rerun/releases/download/0.31.1/rerun_cpp_sdk.zip)
+    URL https://github.com/rerun-io/rerun/releases/download/0.34.1/rerun_cpp_sdk.zip)
 FetchContent_MakeAvailable(rerun_sdk)
 
 # Suppress strict warnings for third-party Rerun SDK code
